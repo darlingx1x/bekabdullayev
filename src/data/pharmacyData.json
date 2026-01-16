@@ -1,0 +1,327 @@
+{
+  "medicines": [
+    {
+      "id": "med-001",
+      "name": "Paracetamol",
+      "nameRu": "Парацетамол",
+      "description": "Жаропонижающее и обезболивающее средство",
+      "manufacturer": "Узфармсаноат",
+      "category": "Обезболивающие"
+    },
+    {
+      "id": "med-002",
+      "name": "Ibuprofen",
+      "nameRu": "Ибупрофен",
+      "description": "Противовоспалительное средство",
+      "manufacturer": "Юлдуз Фарма",
+      "category": "Противовоспалительные"
+    },
+    {
+      "id": "med-003",
+      "name": "Aspirin",
+      "nameRu": "Аспирин",
+      "description": "Жаропонижающее и противовоспалительное",
+      "manufacturer": "Bayer",
+      "category": "Обезболивающие"
+    },
+    {
+      "id": "med-004",
+      "name": "Amoxicillin",
+      "nameRu": "Амоксициллин",
+      "description": "Антибиотик широкого спектра",
+      "manufacturer": "Узфармсаноат",
+      "category": "Антибиотики"
+    },
+    {
+      "id": "med-005",
+      "name": "Ciprofloxacin",
+      "nameRu": "Ципрофлоксацин",
+      "description": "Антибактериальное средство",
+      "manufacturer": "Юлдуз Фарма",
+      "category": "Антибиотики"
+    },
+    {
+      "id": "med-006",
+      "name": "Omeprazole",
+      "nameRu": "Омепразол",
+      "description": "Средство для лечения язвы желудка",
+      "manufacturer": "Узфармсаноат",
+      "category": "Желудочно-кишечные"
+    },
+    {
+      "id": "med-007",
+      "name": "Metformin",
+      "nameRu": "Метформин",
+      "description": "Препарат для лечения диабета",
+      "manufacturer": "Юлдуз Фарма",
+      "category": "Противодиабетические"
+    },
+    {
+      "id": "med-008",
+      "name": "Atorvastatin",
+      "nameRu": "Аторвастатин",
+      "description": "Снижает уровень холестерина",
+      "manufacturer": "Pfizer",
+      "category": "Сердечно-сосудистые"
+    },
+    {
+      "id": "med-009",
+      "name": "Lisinopril",
+      "nameRu": "Лизиноприл",
+      "description": "Препарат от гипертонии",
+      "manufacturer": "Узфармсаноат",
+      "category": "Сердечно-сосудистые"
+    },
+    {
+      "id": "med-010",
+      "name": "Cetirizine",
+      "nameRu": "Цетиризин",
+      "description": "Антигистаминное средство",
+      "manufacturer": "Юлдуз Фарма",
+      "category": "Антигистаминные"
+    },
+    {
+      "id": "med-011",
+      "name": "Loratadine",
+      "nameRu": "Лоратадин",
+      "description": "Противоаллергическое средство",
+      "manufacturer": "Узфармсаноат",
+      "category": "Антигистаминные"
+    },
+    {
+      "id": "med-012",
+      "name": "Vitamin D3",
+      "nameRu": "Витамин Д3",
+      "description": "Витаминная добавка",
+      "manufacturer": "Юлдуз Фарма",
+      "category": "Витамины"
+    },
+    {
+      "id": "med-013",
+      "name": "Vitamin C",
+      "nameRu": "Витамин С",
+      "description": "Аскорбиновая кислота",
+      "manufacturer": "Узфармсаноат",
+      "category": "Витамины"
+    },
+    {
+      "id": "med-014",
+      "name": "Multivitamin",
+      "nameRu": "Мультивитамины",
+      "description": "Комплекс витаминов и минералов",
+      "manufacturer": "Юлдуз Фарма",
+      "category": "Витамины"
+    },
+    {
+      "id": "med-015",
+      "name": "Dexamethasone",
+      "nameRu": "Дексаметазон",
+      "description": "Противовоспалительное гормональное средство",
+      "manufacturer": "Узфармсаноат",
+      "category": "Гормональные"
+    },
+    {
+      "id": "med-016",
+      "name": "Prednisolone",
+      "nameRu": "Преднизолон",
+      "description": "Кортикостероид",
+      "manufacturer": "Юлдуз Фарма",
+      "category": "Гормональные"
+    },
+    {
+      "id": "med-017",
+      "name": "Insulin",
+      "nameRu": "Инсулин",
+      "description": "Гормон для лечения диабета",
+      "manufacturer": "Novo Nordisk",
+      "category": "Противодиабетические"
+    },
+    {
+      "id": "med-018",
+      "name": "Salbutamol",
+      "nameRu": "Сальбутамол",
+      "description": "Бронхорасширяющее средство",
+      "manufacturer": "Узфармсаноат",
+      "category": "Респираторные"
+    },
+    {
+      "id": "med-019",
+      "name": "Ambroxol",
+      "nameRu": "Амброксол",
+      "description": "Отхаркивающее средство",
+      "manufacturer": "Юлдуз Фарма",
+      "category": "Респираторные"
+    },
+    {
+      "id": "med-020",
+      "name": "Bromhexine",
+      "nameRu": "Бромгексин",
+      "description": "Муколитическое средство",
+      "manufacturer": "Узфармсаноат",
+      "category": "Респираторные"
+    }
+  ],
+  "pharmacies": [
+    {
+      "id": "pharm-001",
+      "name": "OXYmed",
+      "district": "Чиланзар",
+      "address": "массив Чиланзар-1, ул. Катартал, 25",
+      "phone": "+998 71 276-45-67",
+      "workingHours": "08:00 - 22:00"
+    },
+    {
+      "id": "pharm-002",
+      "name": "999",
+      "district": "Юнусабад",
+      "address": "массив Юнусабад-5, ул. Янгишахар, 12",
+      "phone": "+998 71 291-33-44",
+      "workingHours": "24 часа"
+    },
+    {
+      "id": "pharm-003",
+      "name": "Dori-Darmon",
+      "district": "Мирзо-Улугбек",
+      "address": "ул. Амира Темура, 108",
+      "phone": "+998 71 244-56-78",
+      "workingHours": "09:00 - 21:00"
+    },
+    {
+      "id": "pharm-004",
+      "name": "Grand Pharm",
+      "district": "Яшнабад",
+      "address": "ул. Бабура, 45",
+      "phone": "+998 71 256-78-90",
+      "workingHours": "08:00 - 23:00"
+    },
+    {
+      "id": "pharm-005",
+      "name": "Tabletka",
+      "district": "Сергели",
+      "address": "массив Сергели-6, ул. Бунёдкор, 78",
+      "phone": "+998 71 278-12-34",
+      "workingHours": "09:00 - 20:00"
+    },
+    {
+      "id": "pharm-006",
+      "name": "Farmatsiya",
+      "district": "Алмазар",
+      "address": "ул. Нукус, 23",
+      "phone": "+998 71 244-90-12",
+      "workingHours": "08:00 - 22:00"
+    },
+    {
+      "id": "pharm-007",
+      "name": "Zdorovye",
+      "district": "Шайхантахур",
+      "address": "ул. Навои, 67",
+      "phone": "+998 71 233-45-67",
+      "workingHours": "24 часа"
+    },
+    {
+      "id": "pharm-008",
+      "name": "Apteka Plus",
+      "district": "Учтепа",
+      "address": "массив Учтепа-11, проспект Бунёдкор, 156",
+      "phone": "+998 71 265-78-90",
+      "workingHours": "09:00 - 21:00"
+    },
+    {
+      "id": "pharm-009",
+      "name": "OXYmed",
+      "district": "Бектемир",
+      "address": "ул. Фаргона йули, 234",
+      "phone": "+998 71 289-12-34",
+      "workingHours": "08:00 - 22:00"
+    },
+    {
+      "id": "pharm-010",
+      "name": "999",
+      "district": "Яккасарай",
+      "address": "ул. Бобура, 89",
+      "phone": "+998 71 241-56-78",
+      "workingHours": "24 часа"
+    },
+    {
+      "id": "pharm-011",
+      "name": "Dori-Darmon",
+      "district": "Мирабад",
+      "address": "ул. Мустакиллик, 45",
+      "phone": "+998 71 252-34-56",
+      "workingHours": "09:00 - 21:00"
+    },
+    {
+      "id": "pharm-012",
+      "name": "Grand Pharm",
+      "district": "Чиланзар",
+      "address": "массив Чиланзар-9, ул. Катартал, 78",
+      "phone": "+998 71 276-90-12",
+      "workingHours": "08:00 - 23:00"
+    },
+    {
+      "id": "pharm-013",
+      "name": "Tabletka",
+      "district": "Юнусабад",
+      "address": "массив Юнусабад-12, ул. Янгишахар, 56",
+      "phone": "+998 71 291-78-90",
+      "workingHours": "09:00 - 20:00"
+    },
+    {
+      "id": "pharm-014",
+      "name": "Farmatsiya",
+      "district": "Мирзо-Улугбек",
+      "address": "ул. Амира Темура, 234",
+      "phone": "+998 71 244-12-34",
+      "workingHours": "08:00 - 22:00"
+    },
+    {
+      "id": "pharm-015",
+      "name": "Zdorovye",
+      "district": "Яшнабад",
+      "address": "ул. Бабура, 123",
+      "phone": "+998 71 256-45-67",
+      "workingHours": "24 часа"
+    },
+    {
+      "id": "pharm-016",
+      "name": "Apteka Plus",
+      "district": "Сергели",
+      "address": "массив Сергели-3, проспект Бунёдкор, 45",
+      "phone": "+998 71 278-56-78",
+      "workingHours": "09:00 - 21:00"
+    },
+    {
+      "id": "pharm-017",
+      "name": "OXYmed",
+      "district": "Алмазар",
+      "address": "ул. Нукус, 67",
+      "phone": "+998 71 244-78-90",
+      "workingHours": "08:00 - 22:00"
+    },
+    {
+      "id": "pharm-018",
+      "name": "999",
+      "district": "Шайхантахур",
+      "address": "ул. Навои, 123",
+      "phone": "+998 71 233-90-12",
+      "workingHours": "24 часа"
+    },
+    {
+      "id": "pharm-019",
+      "name": "Dori-Darmon",
+      "district": "Учтепа",
+      "address": "массив Учтепа-5, проспект Бунёдкор, 89",
+      "phone": "+998 71 265-12-34",
+      "workingHours": "09:00 - 21:00"
+    },
+    {
+      "id": "pharm-020",
+      "name": "Grand Pharm",
+      "district": "Бектемир",
+      "address": "ул. Фаргона йули, 156",
+      "phone": "+998 71 289-45-67",
+      "workingHours": "08:00 - 23:00"
+    }
+  ],
+  "inventory": []
+}
